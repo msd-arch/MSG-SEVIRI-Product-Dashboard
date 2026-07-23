@@ -1,0 +1,362 @@
+{
+  "generated": "2026-07-20T14:00:22",
+  "kind": "forecast_cloud_sequence",
+  "projection": "EPSG:3857",
+  "bounds": [
+    [
+      20.0,
+      55.0
+    ],
+    [
+      40.0,
+      85.0
+    ]
+  ],
+  "region": {
+    "west": 55.0,
+    "south": 20.0,
+    "east": 85.0,
+    "north": 40.0
+  },
+  "ir_scale_K": [
+    190.0,
+    310.0
+  ],
+  "style": "windy",
+  "sources": {
+    "observed": "MSG/SEVIRI native (.nat), local archive",
+    "forecast": "http://203.135.4.150:3666/WRF/"
+  },
+  "method": "Observed frames are MSG IR_108 brightness temperature. Forecast frames are synthesised from WRF: cloud optical depth is integrated downward (water 0.145, ice 0.272 m2/g) and the temperature at tau=1 is taken as cloud-top brightness temperature; clear columns use TSK. Both are resampled to the same EPSG:3857 grid and share one IR enhancement.",
+  "sequence_count": 5,
+  "frame_count": 30,
+  "sequences": [
+    {
+      "id": "20260629_0100_d01",
+      "domain": "d01",
+      "anchor": "2026-06-29T01:00:00",
+      "anchor_utc": "Mon, 29 Jun 2026 01:00:00 UTC",
+      "forecast_hours": 6,
+      "step_hours": 1,
+      "frame_count": 7,
+      "frames": [
+        {
+          "type": "observed",
+          "valid": "2026-06-29T01:00:00",
+          "valid_utc": "2026-06-29 01:00 UTC",
+          "lead_hours": 0.0,
+          "cloud_cover_pct": null,
+          "file": "MSG_20260629_0100_obs_ir108.png",
+          "label": "Observed MSG IR 10.8 um"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-06-29T02:00:00",
+          "valid_utc": "2026-06-29 02:00 UTC",
+          "lead_hours": 1.0,
+          "cloud_cover_pct": 3.9,
+          "file": "WRF_d01_20260629_0200_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+1h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-06-29T03:00:00",
+          "valid_utc": "2026-06-29 03:00 UTC",
+          "lead_hours": 2.0,
+          "cloud_cover_pct": 3.2,
+          "file": "WRF_d01_20260629_0300_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+2h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-06-29T04:00:00",
+          "valid_utc": "2026-06-29 04:00 UTC",
+          "lead_hours": 3.0,
+          "cloud_cover_pct": 2.4,
+          "file": "WRF_d01_20260629_0400_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+3h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-06-29T05:00:00",
+          "valid_utc": "2026-06-29 05:00 UTC",
+          "lead_hours": 4.0,
+          "cloud_cover_pct": 1.9,
+          "file": "WRF_d01_20260629_0500_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+4h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-06-29T06:00:00",
+          "valid_utc": "2026-06-29 06:00 UTC",
+          "lead_hours": 5.0,
+          "cloud_cover_pct": 0.0,
+          "file": "WRF_d01_20260629_0600_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+5h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-06-29T07:00:00",
+          "valid_utc": "2026-06-29 07:00 UTC",
+          "lead_hours": 6.0,
+          "cloud_cover_pct": 2.5,
+          "file": "WRF_d01_20260629_0700_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+6h"
+        }
+      ]
+    },
+    {
+      "id": "20260709_1200_d01",
+      "domain": "d01",
+      "anchor": "2026-07-09T12:00:00",
+      "anchor_utc": "Thu, 09 Jul 2026 12:00:00 UTC",
+      "forecast_hours": 6,
+      "step_hours": 1,
+      "frame_count": 7,
+      "frames": [
+        {
+          "type": "observed",
+          "valid": "2026-07-09T12:00:00",
+          "valid_utc": "2026-07-09 12:00 UTC",
+          "lead_hours": 0.0,
+          "cloud_cover_pct": null,
+          "file": "MSG_20260709_1200_obs_ir108.png",
+          "label": "Observed MSG IR 10.8 um"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-09T13:00:00",
+          "valid_utc": "2026-07-09 13:00 UTC",
+          "lead_hours": 1.0,
+          "cloud_cover_pct": 15.3,
+          "file": "WRF_d01_20260709_1300_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+1h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-09T14:00:00",
+          "valid_utc": "2026-07-09 14:00 UTC",
+          "lead_hours": 2.0,
+          "cloud_cover_pct": 16.6,
+          "file": "WRF_d01_20260709_1400_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+2h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-09T15:00:00",
+          "valid_utc": "2026-07-09 15:00 UTC",
+          "lead_hours": 3.0,
+          "cloud_cover_pct": 15.9,
+          "file": "WRF_d01_20260709_1500_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+3h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-09T16:00:00",
+          "valid_utc": "2026-07-09 16:00 UTC",
+          "lead_hours": 4.0,
+          "cloud_cover_pct": 14.9,
+          "file": "WRF_d01_20260709_1600_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+4h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-09T17:00:00",
+          "valid_utc": "2026-07-09 17:00 UTC",
+          "lead_hours": 5.0,
+          "cloud_cover_pct": 14.5,
+          "file": "WRF_d01_20260709_1700_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+5h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-09T18:00:00",
+          "valid_utc": "2026-07-09 18:00 UTC",
+          "lead_hours": 6.0,
+          "cloud_cover_pct": 14.5,
+          "file": "WRF_d01_20260709_1800_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+6h"
+        }
+      ]
+    },
+    {
+      "id": "20260715_0500_d01",
+      "domain": "d01",
+      "anchor": "2026-07-15T05:00:00",
+      "anchor_utc": "Wed, 15 Jul 2026 05:00:00 UTC",
+      "forecast_hours": 6,
+      "step_hours": 1,
+      "frame_count": 7,
+      "frames": [
+        {
+          "type": "observed",
+          "valid": "2026-07-15T05:00:00",
+          "valid_utc": "2026-07-15 05:00 UTC",
+          "lead_hours": 0.0,
+          "cloud_cover_pct": null,
+          "file": "MSG_20260715_0500_obs_ir108.png",
+          "label": "Observed MSG IR 10.8 um"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-15T06:00:00",
+          "valid_utc": "2026-07-15 06:00 UTC",
+          "lead_hours": 1.0,
+          "cloud_cover_pct": 0.0,
+          "file": "WRF_d01_20260715_0600_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+1h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-15T07:00:00",
+          "valid_utc": "2026-07-15 07:00 UTC",
+          "lead_hours": 2.0,
+          "cloud_cover_pct": 11.3,
+          "file": "WRF_d01_20260715_0700_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+2h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-15T08:00:00",
+          "valid_utc": "2026-07-15 08:00 UTC",
+          "lead_hours": 3.0,
+          "cloud_cover_pct": 14.4,
+          "file": "WRF_d01_20260715_0800_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+3h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-15T09:00:00",
+          "valid_utc": "2026-07-15 09:00 UTC",
+          "lead_hours": 4.0,
+          "cloud_cover_pct": 15.4,
+          "file": "WRF_d01_20260715_0900_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+4h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-15T10:00:00",
+          "valid_utc": "2026-07-15 10:00 UTC",
+          "lead_hours": 5.0,
+          "cloud_cover_pct": 16.2,
+          "file": "WRF_d01_20260715_1000_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+5h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-15T11:00:00",
+          "valid_utc": "2026-07-15 11:00 UTC",
+          "lead_hours": 6.0,
+          "cloud_cover_pct": 16.6,
+          "file": "WRF_d01_20260715_1100_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+6h"
+        }
+      ]
+    },
+    {
+      "id": "20260720_0000_d01",
+      "domain": "d01",
+      "anchor": "2026-07-20T00:00:00",
+      "anchor_utc": "Mon, 20 Jul 2026 00:00:00 UTC",
+      "forecast_hours": 3,
+      "step_hours": 1.0,
+      "step_minutes": 60,
+      "frame_count": 4,
+      "frames": [
+        {
+          "type": "observed",
+          "valid": "2026-07-20T00:00:00",
+          "valid_utc": "2026-07-20 00:00 UTC",
+          "lead_hours": 0.0,
+          "cloud_cover_pct": null,
+          "file": "MSG_20260720_0000_obs_ir108.png",
+          "label": "Observed MSG IR 10.8 um"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-20T01:00:00",
+          "valid_utc": "2026-07-20 01:00 UTC",
+          "lead_hours": 1.0,
+          "cloud_cover_pct": 17.5,
+          "file": "WRF_d01_20260720_0100_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+1h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-20T02:00:00",
+          "valid_utc": "2026-07-20 02:00 UTC",
+          "lead_hours": 2.0,
+          "cloud_cover_pct": 22.6,
+          "file": "WRF_d01_20260720_0200_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+2h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-20T03:00:00",
+          "valid_utc": "2026-07-20 03:00 UTC",
+          "lead_hours": 3.0,
+          "cloud_cover_pct": 24.7,
+          "file": "WRF_d01_20260720_0300_synthir.png",
+          "label": "Forecast WRF D01 synthetic IR  T+3h"
+        }
+      ]
+    },
+    {
+      "id": "20260720_0000_d02",
+      "domain": "d02",
+      "anchor": "2026-07-20T00:00:00",
+      "anchor_utc": "Mon, 20 Jul 2026 00:00:00 UTC",
+      "forecast_hours": 3,
+      "step_hours": 0.25,
+      "step_minutes": 15,
+      "frame_count": 5,
+      "frames": [
+        {
+          "type": "observed",
+          "valid": "2026-07-20T00:00:00",
+          "valid_utc": "2026-07-20 00:00 UTC",
+          "lead_hours": 0.0,
+          "cloud_cover_pct": null,
+          "file": "MSG_20260720_0000_obs_ir108.png",
+          "label": "Observed MSG IR 10.8 um"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-20T00:15:00",
+          "valid_utc": "2026-07-20 00:15 UTC",
+          "lead_hours": 0.25,
+          "cloud_cover_pct": 8.6,
+          "file": "WRF_d02_20260720_0015_synthir.png",
+          "label": "Forecast WRF D02 synthetic IR  T+15m"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-20T01:00:00",
+          "valid_utc": "2026-07-20 01:00 UTC",
+          "lead_hours": 1.0,
+          "cloud_cover_pct": 16.4,
+          "file": "WRF_d02_20260720_0100_synthir.png",
+          "label": "Forecast WRF D02 synthetic IR  T+1h"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-20T02:15:00",
+          "valid_utc": "2026-07-20 02:15 UTC",
+          "lead_hours": 2.25,
+          "cloud_cover_pct": 21.8,
+          "file": "WRF_d02_20260720_0215_synthir.png",
+          "label": "Forecast WRF D02 synthetic IR  T+2h15m"
+        },
+        {
+          "type": "forecast",
+          "valid": "2026-07-20T03:00:00",
+          "valid_utc": "2026-07-20 03:00 UTC",
+          "lead_hours": 3.0,
+          "cloud_cover_pct": 22.9,
+          "file": "WRF_d02_20260720_0300_synthir.png",
+          "label": "Forecast WRF D02 synthetic IR  T+3h"
+        }
+      ]
+    }
+  ]
+}

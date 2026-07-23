@@ -1,0 +1,11 @@
+/node_modules
+/.next
+/out
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+
+# Local junction to the ~1.5GB notebook image export -- not part of the repo,
+# deliberately excluded (not committed elsewhere either; deployed site won't
+# have Browser/Layers thumbnails until that data is hosted somewhere real).
+/public/msg_products
