@@ -1,0 +1,43 @@
+{
+  "generated": "2026-08-04T01:39:57.766153+00:00",
+  "source": "real WRF D02 output (wrf_cache/), read directly via netCDF4 -- no wrf-python",
+  "note": "Dated 2026-07-20 -- does not overlap the 2026-06-22..07-15 MSG archive. Real data, wrong dates for a same-timestep MSG cross-check; see hazards.py.",
+  "timesteps": [
+    {
+      "valid": "20260720T001500",
+      "t2m": "wrf_d02_real/t2m/20260720T001500.json",
+      "cloud": "wrf_d02_real/cloud/20260720T001500.json",
+      "wind10m": "wrf_d02_real/wind10m/20260720T001500.json"
+    },
+    {
+      "valid": "20260720T003000",
+      "t2m": "wrf_d02_real/t2m/20260720T003000.json",
+      "cloud": "wrf_d02_real/cloud/20260720T003000.json",
+      "wind10m": "wrf_d02_real/wind10m/20260720T003000.json"
+    },
+    {
+      "valid": "20260720T013000",
+      "t2m": "wrf_d02_real/t2m/20260720T013000.json",
+      "cloud": "wrf_d02_real/cloud/20260720T013000.json",
+      "wind10m": "wrf_d02_real/wind10m/20260720T013000.json"
+    },
+    {
+      "valid": "20260720T014500",
+      "t2m": "wrf_d02_real/t2m/20260720T014500.json",
+      "cloud": "wrf_d02_real/cloud/20260720T014500.json",
+      "wind10m": "wrf_d02_real/wind10m/20260720T014500.json"
+    },
+    {
+      "valid": "20260720T020000",
+      "t2m": "wrf_d02_real/t2m/20260720T020000.json",
+      "cloud": "wrf_d02_real/cloud/20260720T020000.json",
+      "wind10m": "wrf_d02_real/wind10m/20260720T020000.json"
+    },
+    {
+      "valid": "20260720T021500",
+      "t2m": "wrf_d02_real/t2m/20260720T021500.json",
+      "cloud": "wrf_d02_real/cloud/20260720T021500.json",
+      "wind10m": "wrf_d02_real/wind10m/20260720T021500.json"
+    }
+  ]
+}

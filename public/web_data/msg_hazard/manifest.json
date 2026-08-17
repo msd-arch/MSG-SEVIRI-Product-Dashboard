@@ -1,0 +1,911 @@
+{
+  "generated": "2026-08-04T01:17:46.581401+00:00",
+  "bbox": [
+    55.0,
+    20.0,
+    85.0,
+    40.0
+  ],
+  "grid_res_deg": 0.25,
+  "source": "real MSG/SEVIRI .nat archive (nat_in), SatPy seviri_l1b_native",
+  "fields": [
+    "overshooting_tops",
+    "night_fog_diff",
+    "glaciation",
+    "dust_a",
+    "dust_b",
+    "ndvi",
+    "cloud_proxy",
+    "skin_temp"
+  ],
+  "timesteps": [
+    {
+      "stamp": "20260622_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260622_0200.json",
+        "night_fog_diff": "night_fog_diff/20260622_0200.json",
+        "glaciation": "glaciation/20260622_0200.json",
+        "dust_a": "dust_a/20260622_0200.json",
+        "dust_b": "dust_b/20260622_0200.json",
+        "ndvi": "ndvi/20260622_0200.json",
+        "cloud_proxy": "cloud_proxy/20260622_0200.json"
+      }
+    },
+    {
+      "stamp": "20260622_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260622_1200.json",
+        "night_fog_diff": "night_fog_diff/20260622_1200.json",
+        "glaciation": "glaciation/20260622_1200.json",
+        "dust_a": "dust_a/20260622_1200.json",
+        "dust_b": "dust_b/20260622_1200.json",
+        "ndvi": "ndvi/20260622_1200.json",
+        "cloud_proxy": "cloud_proxy/20260622_1200.json"
+      }
+    },
+    {
+      "stamp": "20260622_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260622_2000.json",
+        "night_fog_diff": "night_fog_diff/20260622_2000.json",
+        "glaciation": "glaciation/20260622_2000.json",
+        "dust_a": "dust_a/20260622_2000.json",
+        "dust_b": "dust_b/20260622_2000.json",
+        "ndvi": "ndvi/20260622_2000.json",
+        "cloud_proxy": "cloud_proxy/20260622_2000.json"
+      }
+    },
+    {
+      "stamp": "20260623_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260623_0200.json",
+        "night_fog_diff": "night_fog_diff/20260623_0200.json",
+        "glaciation": "glaciation/20260623_0200.json",
+        "dust_a": "dust_a/20260623_0200.json",
+        "dust_b": "dust_b/20260623_0200.json",
+        "ndvi": "ndvi/20260623_0200.json",
+        "cloud_proxy": "cloud_proxy/20260623_0200.json"
+      }
+    },
+    {
+      "stamp": "20260623_0845",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260623_0845.json",
+        "night_fog_diff": "night_fog_diff/20260623_0845.json",
+        "glaciation": "glaciation/20260623_0845.json",
+        "dust_a": "dust_a/20260623_0845.json",
+        "dust_b": "dust_b/20260623_0845.json",
+        "ndvi": "ndvi/20260623_0845.json",
+        "cloud_proxy": "cloud_proxy/20260623_0845.json"
+      }
+    },
+    {
+      "stamp": "20260629_0100",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260629_0100.json",
+        "night_fog_diff": "night_fog_diff/20260629_0100.json",
+        "glaciation": "glaciation/20260629_0100.json",
+        "dust_a": "dust_a/20260629_0100.json",
+        "dust_b": "dust_b/20260629_0100.json",
+        "ndvi": "ndvi/20260629_0100.json",
+        "cloud_proxy": "cloud_proxy/20260629_0100.json"
+      }
+    },
+    {
+      "stamp": "20260706_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260706_0200.json",
+        "night_fog_diff": "night_fog_diff/20260706_0200.json",
+        "glaciation": "glaciation/20260706_0200.json",
+        "dust_a": "dust_a/20260706_0200.json",
+        "dust_b": "dust_b/20260706_0200.json",
+        "ndvi": "ndvi/20260706_0200.json",
+        "cloud_proxy": "cloud_proxy/20260706_0200.json"
+      }
+    },
+    {
+      "stamp": "20260706_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260706_1200.json",
+        "night_fog_diff": "night_fog_diff/20260706_1200.json",
+        "glaciation": "glaciation/20260706_1200.json",
+        "dust_a": "dust_a/20260706_1200.json",
+        "dust_b": "dust_b/20260706_1200.json",
+        "ndvi": "ndvi/20260706_1200.json",
+        "cloud_proxy": "cloud_proxy/20260706_1200.json"
+      }
+    },
+    {
+      "stamp": "20260706_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260706_2000.json",
+        "night_fog_diff": "night_fog_diff/20260706_2000.json",
+        "glaciation": "glaciation/20260706_2000.json",
+        "dust_a": "dust_a/20260706_2000.json",
+        "dust_b": "dust_b/20260706_2000.json",
+        "ndvi": "ndvi/20260706_2000.json",
+        "cloud_proxy": "cloud_proxy/20260706_2000.json"
+      }
+    },
+    {
+      "stamp": "20260707_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260707_0200.json",
+        "night_fog_diff": "night_fog_diff/20260707_0200.json",
+        "glaciation": "glaciation/20260707_0200.json",
+        "dust_a": "dust_a/20260707_0200.json",
+        "dust_b": "dust_b/20260707_0200.json",
+        "ndvi": "ndvi/20260707_0200.json",
+        "cloud_proxy": "cloud_proxy/20260707_0200.json"
+      }
+    },
+    {
+      "stamp": "20260707_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260707_1200.json",
+        "night_fog_diff": "night_fog_diff/20260707_1200.json",
+        "glaciation": "glaciation/20260707_1200.json",
+        "dust_a": "dust_a/20260707_1200.json",
+        "dust_b": "dust_b/20260707_1200.json",
+        "ndvi": "ndvi/20260707_1200.json",
+        "cloud_proxy": "cloud_proxy/20260707_1200.json"
+      }
+    },
+    {
+      "stamp": "20260707_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260707_2000.json",
+        "night_fog_diff": "night_fog_diff/20260707_2000.json",
+        "glaciation": "glaciation/20260707_2000.json",
+        "dust_a": "dust_a/20260707_2000.json",
+        "dust_b": "dust_b/20260707_2000.json",
+        "ndvi": "ndvi/20260707_2000.json",
+        "cloud_proxy": "cloud_proxy/20260707_2000.json"
+      }
+    },
+    {
+      "stamp": "20260708_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260708_0200.json",
+        "night_fog_diff": "night_fog_diff/20260708_0200.json",
+        "glaciation": "glaciation/20260708_0200.json",
+        "dust_a": "dust_a/20260708_0200.json",
+        "dust_b": "dust_b/20260708_0200.json",
+        "ndvi": "ndvi/20260708_0200.json",
+        "cloud_proxy": "cloud_proxy/20260708_0200.json"
+      }
+    },
+    {
+      "stamp": "20260708_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260708_1200.json",
+        "night_fog_diff": "night_fog_diff/20260708_1200.json",
+        "glaciation": "glaciation/20260708_1200.json",
+        "dust_a": "dust_a/20260708_1200.json",
+        "dust_b": "dust_b/20260708_1200.json",
+        "ndvi": "ndvi/20260708_1200.json",
+        "cloud_proxy": "cloud_proxy/20260708_1200.json"
+      }
+    },
+    {
+      "stamp": "20260708_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260708_2000.json",
+        "night_fog_diff": "night_fog_diff/20260708_2000.json",
+        "glaciation": "glaciation/20260708_2000.json",
+        "dust_a": "dust_a/20260708_2000.json",
+        "dust_b": "dust_b/20260708_2000.json",
+        "ndvi": "ndvi/20260708_2000.json",
+        "cloud_proxy": "cloud_proxy/20260708_2000.json"
+      }
+    },
+    {
+      "stamp": "20260709_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260709_0200.json",
+        "night_fog_diff": "night_fog_diff/20260709_0200.json",
+        "glaciation": "glaciation/20260709_0200.json",
+        "dust_a": "dust_a/20260709_0200.json",
+        "dust_b": "dust_b/20260709_0200.json",
+        "ndvi": "ndvi/20260709_0200.json",
+        "cloud_proxy": "cloud_proxy/20260709_0200.json"
+      }
+    },
+    {
+      "stamp": "20260709_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260709_1200.json",
+        "night_fog_diff": "night_fog_diff/20260709_1200.json",
+        "glaciation": "glaciation/20260709_1200.json",
+        "dust_a": "dust_a/20260709_1200.json",
+        "dust_b": "dust_b/20260709_1200.json",
+        "ndvi": "ndvi/20260709_1200.json",
+        "cloud_proxy": "cloud_proxy/20260709_1200.json"
+      }
+    },
+    {
+      "stamp": "20260709_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260709_2000.json",
+        "night_fog_diff": "night_fog_diff/20260709_2000.json",
+        "glaciation": "glaciation/20260709_2000.json",
+        "dust_a": "dust_a/20260709_2000.json",
+        "dust_b": "dust_b/20260709_2000.json",
+        "ndvi": "ndvi/20260709_2000.json",
+        "cloud_proxy": "cloud_proxy/20260709_2000.json"
+      }
+    },
+    {
+      "stamp": "20260710_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260710_0200.json",
+        "night_fog_diff": "night_fog_diff/20260710_0200.json",
+        "glaciation": "glaciation/20260710_0200.json",
+        "dust_a": "dust_a/20260710_0200.json",
+        "dust_b": "dust_b/20260710_0200.json",
+        "ndvi": "ndvi/20260710_0200.json",
+        "cloud_proxy": "cloud_proxy/20260710_0200.json"
+      }
+    },
+    {
+      "stamp": "20260710_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260710_1200.json",
+        "night_fog_diff": "night_fog_diff/20260710_1200.json",
+        "glaciation": "glaciation/20260710_1200.json",
+        "dust_a": "dust_a/20260710_1200.json",
+        "dust_b": "dust_b/20260710_1200.json",
+        "ndvi": "ndvi/20260710_1200.json",
+        "cloud_proxy": "cloud_proxy/20260710_1200.json"
+      }
+    },
+    {
+      "stamp": "20260710_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260710_2000.json",
+        "night_fog_diff": "night_fog_diff/20260710_2000.json",
+        "glaciation": "glaciation/20260710_2000.json",
+        "dust_a": "dust_a/20260710_2000.json",
+        "dust_b": "dust_b/20260710_2000.json",
+        "ndvi": "ndvi/20260710_2000.json",
+        "cloud_proxy": "cloud_proxy/20260710_2000.json"
+      }
+    },
+    {
+      "stamp": "20260711_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260711_0200.json",
+        "night_fog_diff": "night_fog_diff/20260711_0200.json",
+        "glaciation": "glaciation/20260711_0200.json",
+        "dust_a": "dust_a/20260711_0200.json",
+        "dust_b": "dust_b/20260711_0200.json",
+        "ndvi": "ndvi/20260711_0200.json",
+        "cloud_proxy": "cloud_proxy/20260711_0200.json"
+      }
+    },
+    {
+      "stamp": "20260711_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260711_1200.json",
+        "night_fog_diff": "night_fog_diff/20260711_1200.json",
+        "glaciation": "glaciation/20260711_1200.json",
+        "dust_a": "dust_a/20260711_1200.json",
+        "dust_b": "dust_b/20260711_1200.json",
+        "ndvi": "ndvi/20260711_1200.json",
+        "cloud_proxy": "cloud_proxy/20260711_1200.json"
+      }
+    },
+    {
+      "stamp": "20260711_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260711_2000.json",
+        "night_fog_diff": "night_fog_diff/20260711_2000.json",
+        "glaciation": "glaciation/20260711_2000.json",
+        "dust_a": "dust_a/20260711_2000.json",
+        "dust_b": "dust_b/20260711_2000.json",
+        "ndvi": "ndvi/20260711_2000.json",
+        "cloud_proxy": "cloud_proxy/20260711_2000.json"
+      }
+    },
+    {
+      "stamp": "20260712_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260712_0200.json",
+        "night_fog_diff": "night_fog_diff/20260712_0200.json",
+        "glaciation": "glaciation/20260712_0200.json",
+        "dust_a": "dust_a/20260712_0200.json",
+        "dust_b": "dust_b/20260712_0200.json",
+        "ndvi": "ndvi/20260712_0200.json",
+        "cloud_proxy": "cloud_proxy/20260712_0200.json"
+      }
+    },
+    {
+      "stamp": "20260712_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260712_1200.json",
+        "night_fog_diff": "night_fog_diff/20260712_1200.json",
+        "glaciation": "glaciation/20260712_1200.json",
+        "dust_a": "dust_a/20260712_1200.json",
+        "dust_b": "dust_b/20260712_1200.json",
+        "ndvi": "ndvi/20260712_1200.json",
+        "cloud_proxy": "cloud_proxy/20260712_1200.json"
+      }
+    },
+    {
+      "stamp": "20260712_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260712_2000.json",
+        "night_fog_diff": "night_fog_diff/20260712_2000.json",
+        "glaciation": "glaciation/20260712_2000.json",
+        "dust_a": "dust_a/20260712_2000.json",
+        "dust_b": "dust_b/20260712_2000.json",
+        "ndvi": "ndvi/20260712_2000.json",
+        "cloud_proxy": "cloud_proxy/20260712_2000.json"
+      }
+    },
+    {
+      "stamp": "20260713_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260713_0200.json",
+        "night_fog_diff": "night_fog_diff/20260713_0200.json",
+        "glaciation": "glaciation/20260713_0200.json",
+        "dust_a": "dust_a/20260713_0200.json",
+        "dust_b": "dust_b/20260713_0200.json",
+        "ndvi": "ndvi/20260713_0200.json",
+        "cloud_proxy": "cloud_proxy/20260713_0200.json"
+      }
+    },
+    {
+      "stamp": "20260713_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260713_1200.json",
+        "night_fog_diff": "night_fog_diff/20260713_1200.json",
+        "glaciation": "glaciation/20260713_1200.json",
+        "dust_a": "dust_a/20260713_1200.json",
+        "dust_b": "dust_b/20260713_1200.json",
+        "ndvi": "ndvi/20260713_1200.json",
+        "cloud_proxy": "cloud_proxy/20260713_1200.json"
+      }
+    },
+    {
+      "stamp": "20260713_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260713_2000.json",
+        "night_fog_diff": "night_fog_diff/20260713_2000.json",
+        "glaciation": "glaciation/20260713_2000.json",
+        "dust_a": "dust_a/20260713_2000.json",
+        "dust_b": "dust_b/20260713_2000.json",
+        "ndvi": "ndvi/20260713_2000.json",
+        "cloud_proxy": "cloud_proxy/20260713_2000.json"
+      }
+    },
+    {
+      "stamp": "20260714_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260714_0200.json",
+        "night_fog_diff": "night_fog_diff/20260714_0200.json",
+        "glaciation": "glaciation/20260714_0200.json",
+        "dust_a": "dust_a/20260714_0200.json",
+        "dust_b": "dust_b/20260714_0200.json",
+        "ndvi": "ndvi/20260714_0200.json",
+        "cloud_proxy": "cloud_proxy/20260714_0200.json"
+      }
+    },
+    {
+      "stamp": "20260714_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260714_1200.json",
+        "night_fog_diff": "night_fog_diff/20260714_1200.json",
+        "glaciation": "glaciation/20260714_1200.json",
+        "dust_a": "dust_a/20260714_1200.json",
+        "dust_b": "dust_b/20260714_1200.json",
+        "ndvi": "ndvi/20260714_1200.json",
+        "cloud_proxy": "cloud_proxy/20260714_1200.json"
+      }
+    },
+    {
+      "stamp": "20260714_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260714_2000.json",
+        "night_fog_diff": "night_fog_diff/20260714_2000.json",
+        "glaciation": "glaciation/20260714_2000.json",
+        "dust_a": "dust_a/20260714_2000.json",
+        "dust_b": "dust_b/20260714_2000.json",
+        "ndvi": "ndvi/20260714_2000.json",
+        "cloud_proxy": "cloud_proxy/20260714_2000.json"
+      }
+    },
+    {
+      "stamp": "20260715_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260715_0200.json",
+        "night_fog_diff": "night_fog_diff/20260715_0200.json",
+        "glaciation": "glaciation/20260715_0200.json",
+        "dust_a": "dust_a/20260715_0200.json",
+        "dust_b": "dust_b/20260715_0200.json",
+        "ndvi": "ndvi/20260715_0200.json",
+        "cloud_proxy": "cloud_proxy/20260715_0200.json"
+      }
+    },
+    {
+      "stamp": "20260715_0500",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260715_0500.json",
+        "night_fog_diff": "night_fog_diff/20260715_0500.json",
+        "glaciation": "glaciation/20260715_0500.json",
+        "dust_a": "dust_a/20260715_0500.json",
+        "dust_b": "dust_b/20260715_0500.json",
+        "ndvi": "ndvi/20260715_0500.json",
+        "cloud_proxy": "cloud_proxy/20260715_0500.json"
+      }
+    },
+    {
+      "stamp": "20260622_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260622_0200.json",
+        "night_fog_diff": "night_fog_diff/20260622_0200.json",
+        "glaciation": "glaciation/20260622_0200.json",
+        "dust_a": "dust_a/20260622_0200.json",
+        "dust_b": "dust_b/20260622_0200.json",
+        "ndvi": "ndvi/20260622_0200.json",
+        "cloud_proxy": "cloud_proxy/20260622_0200.json",
+        "skin_temp": "skin_temp/20260622_0200.json"
+      }
+    },
+    {
+      "stamp": "20260622_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260622_1200.json",
+        "night_fog_diff": "night_fog_diff/20260622_1200.json",
+        "glaciation": "glaciation/20260622_1200.json",
+        "dust_a": "dust_a/20260622_1200.json",
+        "dust_b": "dust_b/20260622_1200.json",
+        "ndvi": "ndvi/20260622_1200.json",
+        "cloud_proxy": "cloud_proxy/20260622_1200.json",
+        "skin_temp": "skin_temp/20260622_1200.json"
+      }
+    },
+    {
+      "stamp": "20260622_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260622_2000.json",
+        "night_fog_diff": "night_fog_diff/20260622_2000.json",
+        "glaciation": "glaciation/20260622_2000.json",
+        "dust_a": "dust_a/20260622_2000.json",
+        "dust_b": "dust_b/20260622_2000.json",
+        "ndvi": "ndvi/20260622_2000.json",
+        "cloud_proxy": "cloud_proxy/20260622_2000.json",
+        "skin_temp": "skin_temp/20260622_2000.json"
+      }
+    },
+    {
+      "stamp": "20260623_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260623_0200.json",
+        "night_fog_diff": "night_fog_diff/20260623_0200.json",
+        "glaciation": "glaciation/20260623_0200.json",
+        "dust_a": "dust_a/20260623_0200.json",
+        "dust_b": "dust_b/20260623_0200.json",
+        "ndvi": "ndvi/20260623_0200.json",
+        "cloud_proxy": "cloud_proxy/20260623_0200.json",
+        "skin_temp": "skin_temp/20260623_0200.json"
+      }
+    },
+    {
+      "stamp": "20260623_0845",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260623_0845.json",
+        "night_fog_diff": "night_fog_diff/20260623_0845.json",
+        "glaciation": "glaciation/20260623_0845.json",
+        "dust_a": "dust_a/20260623_0845.json",
+        "dust_b": "dust_b/20260623_0845.json",
+        "ndvi": "ndvi/20260623_0845.json",
+        "cloud_proxy": "cloud_proxy/20260623_0845.json",
+        "skin_temp": "skin_temp/20260623_0845.json"
+      }
+    },
+    {
+      "stamp": "20260629_0100",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260629_0100.json",
+        "night_fog_diff": "night_fog_diff/20260629_0100.json",
+        "glaciation": "glaciation/20260629_0100.json",
+        "dust_a": "dust_a/20260629_0100.json",
+        "dust_b": "dust_b/20260629_0100.json",
+        "ndvi": "ndvi/20260629_0100.json",
+        "cloud_proxy": "cloud_proxy/20260629_0100.json",
+        "skin_temp": "skin_temp/20260629_0100.json"
+      }
+    },
+    {
+      "stamp": "20260706_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260706_0200.json",
+        "night_fog_diff": "night_fog_diff/20260706_0200.json",
+        "glaciation": "glaciation/20260706_0200.json",
+        "dust_a": "dust_a/20260706_0200.json",
+        "dust_b": "dust_b/20260706_0200.json",
+        "ndvi": "ndvi/20260706_0200.json",
+        "cloud_proxy": "cloud_proxy/20260706_0200.json",
+        "skin_temp": "skin_temp/20260706_0200.json"
+      }
+    },
+    {
+      "stamp": "20260706_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260706_1200.json",
+        "night_fog_diff": "night_fog_diff/20260706_1200.json",
+        "glaciation": "glaciation/20260706_1200.json",
+        "dust_a": "dust_a/20260706_1200.json",
+        "dust_b": "dust_b/20260706_1200.json",
+        "ndvi": "ndvi/20260706_1200.json",
+        "cloud_proxy": "cloud_proxy/20260706_1200.json",
+        "skin_temp": "skin_temp/20260706_1200.json"
+      }
+    },
+    {
+      "stamp": "20260706_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260706_2000.json",
+        "night_fog_diff": "night_fog_diff/20260706_2000.json",
+        "glaciation": "glaciation/20260706_2000.json",
+        "dust_a": "dust_a/20260706_2000.json",
+        "dust_b": "dust_b/20260706_2000.json",
+        "ndvi": "ndvi/20260706_2000.json",
+        "cloud_proxy": "cloud_proxy/20260706_2000.json",
+        "skin_temp": "skin_temp/20260706_2000.json"
+      }
+    },
+    {
+      "stamp": "20260707_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260707_0200.json",
+        "night_fog_diff": "night_fog_diff/20260707_0200.json",
+        "glaciation": "glaciation/20260707_0200.json",
+        "dust_a": "dust_a/20260707_0200.json",
+        "dust_b": "dust_b/20260707_0200.json",
+        "ndvi": "ndvi/20260707_0200.json",
+        "cloud_proxy": "cloud_proxy/20260707_0200.json",
+        "skin_temp": "skin_temp/20260707_0200.json"
+      }
+    },
+    {
+      "stamp": "20260707_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260707_1200.json",
+        "night_fog_diff": "night_fog_diff/20260707_1200.json",
+        "glaciation": "glaciation/20260707_1200.json",
+        "dust_a": "dust_a/20260707_1200.json",
+        "dust_b": "dust_b/20260707_1200.json",
+        "ndvi": "ndvi/20260707_1200.json",
+        "cloud_proxy": "cloud_proxy/20260707_1200.json",
+        "skin_temp": "skin_temp/20260707_1200.json"
+      }
+    },
+    {
+      "stamp": "20260707_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260707_2000.json",
+        "night_fog_diff": "night_fog_diff/20260707_2000.json",
+        "glaciation": "glaciation/20260707_2000.json",
+        "dust_a": "dust_a/20260707_2000.json",
+        "dust_b": "dust_b/20260707_2000.json",
+        "ndvi": "ndvi/20260707_2000.json",
+        "cloud_proxy": "cloud_proxy/20260707_2000.json",
+        "skin_temp": "skin_temp/20260707_2000.json"
+      }
+    },
+    {
+      "stamp": "20260708_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260708_0200.json",
+        "night_fog_diff": "night_fog_diff/20260708_0200.json",
+        "glaciation": "glaciation/20260708_0200.json",
+        "dust_a": "dust_a/20260708_0200.json",
+        "dust_b": "dust_b/20260708_0200.json",
+        "ndvi": "ndvi/20260708_0200.json",
+        "cloud_proxy": "cloud_proxy/20260708_0200.json",
+        "skin_temp": "skin_temp/20260708_0200.json"
+      }
+    },
+    {
+      "stamp": "20260708_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260708_1200.json",
+        "night_fog_diff": "night_fog_diff/20260708_1200.json",
+        "glaciation": "glaciation/20260708_1200.json",
+        "dust_a": "dust_a/20260708_1200.json",
+        "dust_b": "dust_b/20260708_1200.json",
+        "ndvi": "ndvi/20260708_1200.json",
+        "cloud_proxy": "cloud_proxy/20260708_1200.json",
+        "skin_temp": "skin_temp/20260708_1200.json"
+      }
+    },
+    {
+      "stamp": "20260708_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260708_2000.json",
+        "night_fog_diff": "night_fog_diff/20260708_2000.json",
+        "glaciation": "glaciation/20260708_2000.json",
+        "dust_a": "dust_a/20260708_2000.json",
+        "dust_b": "dust_b/20260708_2000.json",
+        "ndvi": "ndvi/20260708_2000.json",
+        "cloud_proxy": "cloud_proxy/20260708_2000.json",
+        "skin_temp": "skin_temp/20260708_2000.json"
+      }
+    },
+    {
+      "stamp": "20260709_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260709_0200.json",
+        "night_fog_diff": "night_fog_diff/20260709_0200.json",
+        "glaciation": "glaciation/20260709_0200.json",
+        "dust_a": "dust_a/20260709_0200.json",
+        "dust_b": "dust_b/20260709_0200.json",
+        "ndvi": "ndvi/20260709_0200.json",
+        "cloud_proxy": "cloud_proxy/20260709_0200.json",
+        "skin_temp": "skin_temp/20260709_0200.json"
+      }
+    },
+    {
+      "stamp": "20260709_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260709_1200.json",
+        "night_fog_diff": "night_fog_diff/20260709_1200.json",
+        "glaciation": "glaciation/20260709_1200.json",
+        "dust_a": "dust_a/20260709_1200.json",
+        "dust_b": "dust_b/20260709_1200.json",
+        "ndvi": "ndvi/20260709_1200.json",
+        "cloud_proxy": "cloud_proxy/20260709_1200.json",
+        "skin_temp": "skin_temp/20260709_1200.json"
+      }
+    },
+    {
+      "stamp": "20260709_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260709_2000.json",
+        "night_fog_diff": "night_fog_diff/20260709_2000.json",
+        "glaciation": "glaciation/20260709_2000.json",
+        "dust_a": "dust_a/20260709_2000.json",
+        "dust_b": "dust_b/20260709_2000.json",
+        "ndvi": "ndvi/20260709_2000.json",
+        "cloud_proxy": "cloud_proxy/20260709_2000.json",
+        "skin_temp": "skin_temp/20260709_2000.json"
+      }
+    },
+    {
+      "stamp": "20260710_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260710_0200.json",
+        "night_fog_diff": "night_fog_diff/20260710_0200.json",
+        "glaciation": "glaciation/20260710_0200.json",
+        "dust_a": "dust_a/20260710_0200.json",
+        "dust_b": "dust_b/20260710_0200.json",
+        "ndvi": "ndvi/20260710_0200.json",
+        "cloud_proxy": "cloud_proxy/20260710_0200.json",
+        "skin_temp": "skin_temp/20260710_0200.json"
+      }
+    },
+    {
+      "stamp": "20260710_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260710_1200.json",
+        "night_fog_diff": "night_fog_diff/20260710_1200.json",
+        "glaciation": "glaciation/20260710_1200.json",
+        "dust_a": "dust_a/20260710_1200.json",
+        "dust_b": "dust_b/20260710_1200.json",
+        "ndvi": "ndvi/20260710_1200.json",
+        "cloud_proxy": "cloud_proxy/20260710_1200.json",
+        "skin_temp": "skin_temp/20260710_1200.json"
+      }
+    },
+    {
+      "stamp": "20260710_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260710_2000.json",
+        "night_fog_diff": "night_fog_diff/20260710_2000.json",
+        "glaciation": "glaciation/20260710_2000.json",
+        "dust_a": "dust_a/20260710_2000.json",
+        "dust_b": "dust_b/20260710_2000.json",
+        "ndvi": "ndvi/20260710_2000.json",
+        "cloud_proxy": "cloud_proxy/20260710_2000.json",
+        "skin_temp": "skin_temp/20260710_2000.json"
+      }
+    },
+    {
+      "stamp": "20260711_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260711_0200.json",
+        "night_fog_diff": "night_fog_diff/20260711_0200.json",
+        "glaciation": "glaciation/20260711_0200.json",
+        "dust_a": "dust_a/20260711_0200.json",
+        "dust_b": "dust_b/20260711_0200.json",
+        "ndvi": "ndvi/20260711_0200.json",
+        "cloud_proxy": "cloud_proxy/20260711_0200.json",
+        "skin_temp": "skin_temp/20260711_0200.json"
+      }
+    },
+    {
+      "stamp": "20260711_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260711_1200.json",
+        "night_fog_diff": "night_fog_diff/20260711_1200.json",
+        "glaciation": "glaciation/20260711_1200.json",
+        "dust_a": "dust_a/20260711_1200.json",
+        "dust_b": "dust_b/20260711_1200.json",
+        "ndvi": "ndvi/20260711_1200.json",
+        "cloud_proxy": "cloud_proxy/20260711_1200.json",
+        "skin_temp": "skin_temp/20260711_1200.json"
+      }
+    },
+    {
+      "stamp": "20260711_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260711_2000.json",
+        "night_fog_diff": "night_fog_diff/20260711_2000.json",
+        "glaciation": "glaciation/20260711_2000.json",
+        "dust_a": "dust_a/20260711_2000.json",
+        "dust_b": "dust_b/20260711_2000.json",
+        "ndvi": "ndvi/20260711_2000.json",
+        "cloud_proxy": "cloud_proxy/20260711_2000.json",
+        "skin_temp": "skin_temp/20260711_2000.json"
+      }
+    },
+    {
+      "stamp": "20260712_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260712_0200.json",
+        "night_fog_diff": "night_fog_diff/20260712_0200.json",
+        "glaciation": "glaciation/20260712_0200.json",
+        "dust_a": "dust_a/20260712_0200.json",
+        "dust_b": "dust_b/20260712_0200.json",
+        "ndvi": "ndvi/20260712_0200.json",
+        "cloud_proxy": "cloud_proxy/20260712_0200.json",
+        "skin_temp": "skin_temp/20260712_0200.json"
+      }
+    },
+    {
+      "stamp": "20260712_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260712_1200.json",
+        "night_fog_diff": "night_fog_diff/20260712_1200.json",
+        "glaciation": "glaciation/20260712_1200.json",
+        "dust_a": "dust_a/20260712_1200.json",
+        "dust_b": "dust_b/20260712_1200.json",
+        "ndvi": "ndvi/20260712_1200.json",
+        "cloud_proxy": "cloud_proxy/20260712_1200.json",
+        "skin_temp": "skin_temp/20260712_1200.json"
+      }
+    },
+    {
+      "stamp": "20260712_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260712_2000.json",
+        "night_fog_diff": "night_fog_diff/20260712_2000.json",
+        "glaciation": "glaciation/20260712_2000.json",
+        "dust_a": "dust_a/20260712_2000.json",
+        "dust_b": "dust_b/20260712_2000.json",
+        "ndvi": "ndvi/20260712_2000.json",
+        "cloud_proxy": "cloud_proxy/20260712_2000.json",
+        "skin_temp": "skin_temp/20260712_2000.json"
+      }
+    },
+    {
+      "stamp": "20260713_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260713_0200.json",
+        "night_fog_diff": "night_fog_diff/20260713_0200.json",
+        "glaciation": "glaciation/20260713_0200.json",
+        "dust_a": "dust_a/20260713_0200.json",
+        "dust_b": "dust_b/20260713_0200.json",
+        "ndvi": "ndvi/20260713_0200.json",
+        "cloud_proxy": "cloud_proxy/20260713_0200.json",
+        "skin_temp": "skin_temp/20260713_0200.json"
+      }
+    },
+    {
+      "stamp": "20260713_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260713_1200.json",
+        "night_fog_diff": "night_fog_diff/20260713_1200.json",
+        "glaciation": "glaciation/20260713_1200.json",
+        "dust_a": "dust_a/20260713_1200.json",
+        "dust_b": "dust_b/20260713_1200.json",
+        "ndvi": "ndvi/20260713_1200.json",
+        "cloud_proxy": "cloud_proxy/20260713_1200.json",
+        "skin_temp": "skin_temp/20260713_1200.json"
+      }
+    },
+    {
+      "stamp": "20260713_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260713_2000.json",
+        "night_fog_diff": "night_fog_diff/20260713_2000.json",
+        "glaciation": "glaciation/20260713_2000.json",
+        "dust_a": "dust_a/20260713_2000.json",
+        "dust_b": "dust_b/20260713_2000.json",
+        "ndvi": "ndvi/20260713_2000.json",
+        "cloud_proxy": "cloud_proxy/20260713_2000.json",
+        "skin_temp": "skin_temp/20260713_2000.json"
+      }
+    },
+    {
+      "stamp": "20260714_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260714_0200.json",
+        "night_fog_diff": "night_fog_diff/20260714_0200.json",
+        "glaciation": "glaciation/20260714_0200.json",
+        "dust_a": "dust_a/20260714_0200.json",
+        "dust_b": "dust_b/20260714_0200.json",
+        "ndvi": "ndvi/20260714_0200.json",
+        "cloud_proxy": "cloud_proxy/20260714_0200.json",
+        "skin_temp": "skin_temp/20260714_0200.json"
+      }
+    },
+    {
+      "stamp": "20260714_1200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260714_1200.json",
+        "night_fog_diff": "night_fog_diff/20260714_1200.json",
+        "glaciation": "glaciation/20260714_1200.json",
+        "dust_a": "dust_a/20260714_1200.json",
+        "dust_b": "dust_b/20260714_1200.json",
+        "ndvi": "ndvi/20260714_1200.json",
+        "cloud_proxy": "cloud_proxy/20260714_1200.json",
+        "skin_temp": "skin_temp/20260714_1200.json"
+      }
+    },
+    {
+      "stamp": "20260714_2000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260714_2000.json",
+        "night_fog_diff": "night_fog_diff/20260714_2000.json",
+        "glaciation": "glaciation/20260714_2000.json",
+        "dust_a": "dust_a/20260714_2000.json",
+        "dust_b": "dust_b/20260714_2000.json",
+        "ndvi": "ndvi/20260714_2000.json",
+        "cloud_proxy": "cloud_proxy/20260714_2000.json",
+        "skin_temp": "skin_temp/20260714_2000.json"
+      }
+    },
+    {
+      "stamp": "20260715_0200",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260715_0200.json",
+        "night_fog_diff": "night_fog_diff/20260715_0200.json",
+        "glaciation": "glaciation/20260715_0200.json",
+        "dust_a": "dust_a/20260715_0200.json",
+        "dust_b": "dust_b/20260715_0200.json",
+        "ndvi": "ndvi/20260715_0200.json",
+        "cloud_proxy": "cloud_proxy/20260715_0200.json",
+        "skin_temp": "skin_temp/20260715_0200.json"
+      }
+    },
+    {
+      "stamp": "20260715_0500",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260715_0500.json",
+        "night_fog_diff": "night_fog_diff/20260715_0500.json",
+        "glaciation": "glaciation/20260715_0500.json",
+        "dust_a": "dust_a/20260715_0500.json",
+        "dust_b": "dust_b/20260715_0500.json",
+        "ndvi": "ndvi/20260715_0500.json",
+        "cloud_proxy": "cloud_proxy/20260715_0500.json",
+        "skin_temp": "skin_temp/20260715_0500.json"
+      }
+    },
+    {
+      "stamp": "20260720_0000",
+      "grids": {
+        "overshooting_tops": "overshooting_tops/20260720_0000.json",
+        "night_fog_diff": "night_fog_diff/20260720_0000.json",
+        "glaciation": "glaciation/20260720_0000.json",
+        "dust_a": "dust_a/20260720_0000.json",
+        "dust_b": "dust_b/20260720_0000.json",
+        "ndvi": "ndvi/20260720_0000.json",
+        "cloud_proxy": "cloud_proxy/20260720_0000.json",
+        "skin_temp": "skin_temp/20260720_0000.json"
+      }
+    }
+  ]
+}

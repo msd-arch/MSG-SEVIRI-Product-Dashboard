@@ -28,6 +28,7 @@ export default function LayersPage() {
   const [slot, setSlot] = useState("");
   const [layers, setLayers] = useState<LoadedLayer[]>([]); // bottom-to-top
   const [soloId, setSoloId] = useState<string | null>(null);
+  const [search, setSearch] = useState("");
 
   // Default day/slot.
   useEffect(() => {
@@ -63,6 +64,20 @@ export default function LayersPage() {
       .map(([group, products]) => ({ group, products }));
   }, [manifest, day, slot]);
 
+  // Search filters within each group; groups that end up empty are hidden entirely.
+  const filteredAvailable = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    if (!q) return available;
+    return available
+      .map((g) => ({
+        group: g.group,
+        products: g.products.filter(
+          (p) => p.label.toLowerCase().includes(q) || p.product.toLowerCase().includes(q),
+        ),
+      }))
+      .filter((g) => g.products.length > 0);
+  }, [available, search]);
+
   // When day/slot changes, re-resolve each loaded layer to the new time (drop missing).
   const changeDay = (d: string) => { setDay(d); reResolve(d, slot); };
   const changeSlot = (s: string) => { setSlot(s); reResolve(day, s); };
@@ -88,6 +103,14 @@ export default function LayersPage() {
   const removeLayer = (id: string) => {
     setLayers((prev) => prev.filter((l) => l.id !== id));
     setSoloId((s) => (s === id ? null : s));
+  };
+  const toggleLayer = (product: string, label: string, group: string, file: string) => {
+    const existing = layers.find((l) => l.product === product);
+    if (existing) {
+      removeLayer(existing.id);
+    } else {
+      addLayer(product, label, group, file);
+    }
   };
   const toggleVisible = (id: string) =>
     setLayers((prev) => prev.map((l) => (l.id === id ? { ...l, visible: !l.visible } : l)));
@@ -205,34 +228,47 @@ export default function LayersPage() {
                 · {fmtDay(day)} {slot && slotLabel(slot)}
               </span>
             </h2>
-            <div className="flex flex-col gap-3">
-              {available.map((g) => (
-                <div key={g.group}>
-                  <div className="mb-1 text-[11px] uppercase tracking-wide text-faint">{g.group}</div>
-                  <ul className="flex flex-col gap-1">
-                    {g.products.map((p) => {
-                      const added = loadedProducts.has(p.product);
-                      return (
-                        <li key={p.product} className="flex items-center gap-2">
-                          <span className="flex-1 truncate text-xs" title={p.label}>{p.label}</span>
-                          <button
-                            onClick={() => addLayer(p.product, p.label, p.group, p.file)}
-                            disabled={added}
-                            className={`rounded-md border px-2 py-1 text-[11px] transition-colors ${
-                              added
-                                ? "cursor-default border-soft text-faint"
-                                : "border-accent text-accent hover:bg-accent hover:text-[#05244a]"
-                            }`}
-                          >
-                            {added ? "Added" : "+ Add"}
-                          </button>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </div>
-              ))}
-            </div>
+            <input
+              type="text"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              placeholder="Search products…"
+              className="mb-3 w-full rounded-lg border border-app bg-elev-2 px-3 py-1.5 text-xs text-main outline-none placeholder:text-faint focus:border-accent"
+            />
+            {filteredAvailable.length === 0 ? (
+              <p className="py-3 text-center text-xs text-faint">No products match &quot;{search}&quot;.</p>
+            ) : (
+              <div className="flex flex-col gap-3">
+                {filteredAvailable.map((g) => (
+                  <div key={g.group}>
+                    <div className="mb-1 text-[11px] uppercase tracking-wide text-faint">{g.group}</div>
+                    <ul className="flex flex-col gap-1">
+                      {g.products.map((p) => {
+                        const added = loadedProducts.has(p.product);
+                        return (
+                          <li key={p.product} className="flex items-center gap-2">
+                            <span className="flex-1 truncate text-xs" title={p.label}>{p.label}</span>
+                            <button
+                              onClick={() => toggleLayer(p.product, p.label, p.group, p.file)}
+                              role="switch"
+                              aria-checked={added}
+                              title={added ? "Remove from map" : "Add to map"}
+                              className={`rounded-md border px-2 py-1 text-[11px] transition-colors ${
+                                added
+                                  ? "border-accent bg-accent text-[#05244a] hover:opacity-80"
+                                  : "border-accent text-accent hover:bg-accent hover:text-[#05244a]"
+                              }`}
+                            >
+                              {added ? "✓ On" : "+ Add"}
+                            </button>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         </div>
 

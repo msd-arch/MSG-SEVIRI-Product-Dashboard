@@ -14,6 +14,7 @@ export default function BrowserPage() {
   const [day, setDay] = useState<string>("all");
   const [slot, setSlot] = useState<string>("all");
   const [product, setProduct] = useState<string>("all");
+  const [search, setSearch] = useState("");
   const [modalIndex, setModalIndex] = useState<number | null>(null);
 
   // Default view once manifest arrives: first day + first slot + all products.
@@ -29,11 +30,13 @@ export default function BrowserPage() {
 
   const filtered = useMemo<ImageEntry[]>(() => {
     if (!manifest) return [];
+    const q = search.trim().toLowerCase();
     const list = manifest.images.filter(
       (img) =>
         (day === "all" || img.date === day) &&
         (slot === "all" || img.slot === slot) &&
-        (product === "all" || img.product === product),
+        (product === "all" || img.product === product) &&
+        (!q || img.label.toLowerCase().includes(q) || img.product.toLowerCase().includes(q)),
     );
     list.sort(
       (a, b) =>
@@ -42,7 +45,7 @@ export default function BrowserPage() {
         (productOrder.get(a.product)! - productOrder.get(b.product)!),
     );
     return list;
-  }, [manifest, day, slot, product, productOrder]);
+  }, [manifest, day, slot, product, search, productOrder]);
 
   if (loading) return <LoadingState />;
   if (error) return <ErrorState message={error} />;
@@ -52,6 +55,7 @@ export default function BrowserPage() {
     setDay(manifest.days[0] ?? "all");
     setSlot(manifest.slots[0] ?? "all");
     setProduct("all");
+    setSearch("");
   };
 
   return (
@@ -83,6 +87,16 @@ export default function BrowserPage() {
           <DaySelect manifest={manifest} value={day} onChange={setDay} />
           <SlotPills manifest={manifest} value={slot} onChange={setSlot} />
           <ProductSelect manifest={manifest} value={product} onChange={setProduct} />
+          <label className="flex flex-col gap-1.5">
+            <span className="text-xs font-semibold uppercase tracking-wide text-faint">Search</span>
+            <input
+              type="text"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              placeholder="Search products…"
+              className="min-w-[180px] rounded-lg border border-app bg-elev px-3 py-2 text-sm text-main outline-none placeholder:text-faint focus:border-accent"
+            />
+          </label>
           <div className="ml-auto flex items-center gap-3">
             <span className="tnum whitespace-nowrap text-sm text-dim">
               <strong className="text-main">{filtered.length}</strong>{" "}

@@ -1,0 +1,161 @@
+{
+  "generated": "2026-08-04T01:25:34.824328+00:00",
+  "note": "MTG/FCI HRFI demo ingestion -- 2 archival scans only, five days apart, NOT a time series and NOT operational. Every scan below is status:'demo'. See ASSIGNMENT_7_early_warning_system_design.docx section 2/6.",
+  "bounds": [
+    [
+      20.0,
+      55.0
+    ],
+    [
+      40.0,
+      85.0
+    ]
+  ],
+  "reader": "fci_l1c_nc",
+  "channels_available": [
+    "vis_06",
+    "nir_22",
+    "ir_38",
+    "ir_105"
+  ],
+  "scans": [
+    {
+      "scan_id": "scan1",
+      "valid": "2026-07-13T11:40:00Z",
+      "status": "demo",
+      "n_chunks": 40,
+      "bounds": [
+        [
+          20.0,
+          55.0
+        ],
+        [
+          40.0,
+          85.0
+        ]
+      ],
+      "channels": {
+        "vis_06": {
+          "status": "ok",
+          "file": "MTG_scan1_vis_06.png",
+          "label": "VIS 0.6",
+          "range": [
+            8.373842239379883,
+            96.31668090820312
+          ]
+        },
+        "nir_22": {
+          "status": "ok",
+          "file": "MTG_scan1_nir_22.png",
+          "label": "NIR 2.2",
+          "range": [
+            0.9343270063400269,
+            43.24150466918945
+          ]
+        },
+        "ir_38": {
+          "status": "ok",
+          "file": "MTG_scan1_ir_38.png",
+          "label": "IR 3.8",
+          "range": [
+            237.56797790527344,
+            332.56689453125
+          ]
+        },
+        "ir_105": {
+          "status": "ok",
+          "file": "MTG_scan1_ir_105.png",
+          "label": "IR 10.5",
+          "range": [
+            199.9074249267578,
+            319.1571960449219
+          ]
+        }
+      },
+      "products": {
+        "night_fog_diff": {
+          "status": "ok",
+          "file": "MTG_scan1_night_fog_diff.png",
+          "label": "Night Fog Difference (IR 3.8 - IR 10.5)",
+          "range": [
+            -0.25897216796875,
+            77.71263122558594
+          ]
+        },
+        "dust_rgb": {
+          "status": "skipped",
+          "reason": "Dust RGB skipped for MTG HRFI: needs IR 8.7 and IR 12.0, neither of which the reduced HRFI product carries (only vis_06/nir_22/ir_38/ir_105). MSG-only hazard."
+        }
+      }
+    },
+    {
+      "scan_id": "scan2",
+      "valid": "2026-07-18T08:30:00Z",
+      "status": "demo",
+      "n_chunks": 40,
+      "bounds": [
+        [
+          20.0,
+          55.0
+        ],
+        [
+          40.0,
+          85.0
+        ]
+      ],
+      "channels": {
+        "vis_06": {
+          "status": "ok",
+          "file": "MTG_scan2_vis_06.png",
+          "label": "VIS 0.6",
+          "range": [
+            8.826668739318848,
+            77.82884216308594
+          ]
+        },
+        "nir_22": {
+          "status": "ok",
+          "file": "MTG_scan2_nir_22.png",
+          "label": "NIR 2.2",
+          "range": [
+            1.167556643486023,
+            51.10948944091797
+          ]
+        },
+        "ir_38": {
+          "status": "ok",
+          "file": "MTG_scan2_ir_38.png",
+          "label": "IR 3.8",
+          "range": [
+            251.27015686035156,
+            340.399658203125
+          ]
+        },
+        "ir_105": {
+          "status": "ok",
+          "file": "MTG_scan2_ir_105.png",
+          "label": "IR 10.5",
+          "range": [
+            202.88174438476562,
+            325.2631530761719
+          ]
+        }
+      },
+      "products": {
+        "night_fog_diff": {
+          "status": "ok",
+          "file": "MTG_scan2_night_fog_diff.png",
+          "label": "Night Fog Difference (IR 3.8 - IR 10.5)",
+          "range": [
+            2.723297119140625,
+            78.15007019042969
+          ]
+        },
+        "dust_rgb": {
+          "status": "skipped",
+          "reason": "Dust RGB skipped for MTG HRFI: needs IR 8.7 and IR 12.0, neither of which the reduced HRFI product carries (only vis_06/nir_22/ir_38/ir_105). MSG-only hazard."
+        }
+      }
+    }
+  ]
+}
