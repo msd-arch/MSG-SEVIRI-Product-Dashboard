@@ -1,5 +1,6 @@
 {
-  "generated": "2026-08-04T01:49:29.896440+00:00",
+  "generated": "2026-08-17T08:55:51.458948+00:00",
+  "locations_mode": "cities",
   "data_quality": {
     "msg": "real MSG/SEVIRI .nat archive, 71 timesteps, 14 days (20260622..20260720)",
     "wrf": "real WRF D02 output, 6 timesteps, 2026-07-20 only -- date-mismatched with the MSG archive, see per-alert gap notes"
@@ -46955,9 +46956,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 17.1 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 23.7 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 31.8 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 10 real MSG days; cross-checked against real WRF 2m temp 31.8 C (0 day(s) offset from this window); 2 of 12 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -46969,11 +46970,11 @@
       "lon": 73.05,
       "category": "fast",
       "hazard": "cold_wave",
-      "flag": true,
-      "confidence": 0.56,
-      "message_en": "Multi-day persistent low nighttime skin temperature (mean -5.6 C). Icing/frost de-icing advisory for aviation; general cold-stress warning for livestock/crops.",
-      "message_ur": "سردی کی لہر کا امکان (اوسط رات کا درجہ حرارت -5.6 C)",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 31.8 C (0 day(s) offset)"
+      "flag": false,
+      "confidence": 0.44,
+      "message_en": "Mean clear-sky night skin temp 12.7 C -- above cold-wave threshold.",
+      "message_ur": "سردی کی لہر کی علامت نہیں",
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 6 real MSG days; cross-checked against real WRF 2m temp 31.8 C (0 day(s) offset); 5 of 11 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -46987,9 +46988,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 22.8 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 22.8 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 33.6 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 33.6 C (0 day(s) offset from this window)"
     },
     {
       "date": "20260622",
@@ -47003,9 +47004,9 @@
       "hazard": "cold_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean night skin temp 8.3 C -- above cold-wave threshold.",
+      "message_en": "Mean clear-sky night skin temp 15.3 C -- above cold-wave threshold.",
       "message_ur": "سردی کی لہر کی علامت نہیں",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 33.6 C (0 day(s) offset)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 8 real MSG days; cross-checked against real WRF 2m temp 33.6 C (0 day(s) offset); 3 of 11 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47019,9 +47020,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 19.3 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 19.3 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 27.7 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 27.7 C (0 day(s) offset from this window)"
     },
     {
       "date": "20260622",
@@ -47035,9 +47036,9 @@
       "hazard": "cold_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean night skin temp 14.2 C -- above cold-wave threshold.",
+      "message_en": "Mean clear-sky night skin temp 14.2 C -- above cold-wave threshold.",
       "message_ur": "سردی کی لہر کی علامت نہیں",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 27.7 C (0 day(s) offset)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 27.7 C (0 day(s) offset)"
     },
     {
       "date": "20260622",
@@ -47051,9 +47052,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 10.5 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 28.4 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 33.4 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 8 real MSG days; cross-checked against real WRF 2m temp 33.4 C (0 day(s) offset from this window); 4 of 12 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47067,9 +47068,9 @@
       "hazard": "cold_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean night skin temp 14.1 C -- above cold-wave threshold.",
+      "message_en": "Mean clear-sky night skin temp 17.0 C -- above cold-wave threshold.",
       "message_ur": "سردی کی لہر کی علامت نہیں",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 33.4 C (0 day(s) offset)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 10 real MSG days; cross-checked against real WRF 2m temp 33.4 C (0 day(s) offset); 1 of 11 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47083,9 +47084,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 33.5 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 33.5 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 23.9 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 23.9 C (0 day(s) offset from this window)"
     },
     {
       "date": "20260622",
@@ -47099,9 +47100,9 @@
       "hazard": "cold_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean night skin temp 16.8 C -- above cold-wave threshold.",
+      "message_en": "Mean clear-sky night skin temp 16.8 C -- above cold-wave threshold.",
       "message_ur": "سردی کی لہر کی علامت نہیں",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 23.9 C (0 day(s) offset)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 23.9 C (0 day(s) offset)"
     },
     {
       "date": "20260622",
@@ -47115,9 +47116,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 20.2 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 23.5 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 35.2 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 35.2 C (0 day(s) offset from this window); 1 of 12 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47131,9 +47132,9 @@
       "hazard": "cold_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean night skin temp 6.9 C -- above cold-wave threshold.",
+      "message_en": "Mean clear-sky night skin temp 16.7 C -- above cold-wave threshold.",
       "message_ur": "سردی کی لہر کی علامت نہیں",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 35.2 C (0 day(s) offset)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 7 real MSG days; cross-checked against real WRF 2m temp 35.2 C (0 day(s) offset); 4 of 11 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47147,9 +47148,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 27.5 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 27.5 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 35.7 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 35.7 C (0 day(s) offset from this window)"
     },
     {
       "date": "20260622",
@@ -47163,9 +47164,9 @@
       "hazard": "cold_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean night skin temp 8.5 C -- above cold-wave threshold.",
+      "message_en": "Mean clear-sky night skin temp 20.8 C -- above cold-wave threshold.",
       "message_ur": "سردی کی لہر کی علامت نہیں",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 35.7 C (0 day(s) offset)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 7 real MSG days; cross-checked against real WRF 2m temp 35.7 C (0 day(s) offset); 4 of 11 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47179,9 +47180,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 30.9 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 30.9 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 28.7 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 28.7 C (0 day(s) offset from this window)"
     },
     {
       "date": "20260622",
@@ -47195,9 +47196,9 @@
       "hazard": "cold_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean night skin temp 7.6 C -- above cold-wave threshold.",
+      "message_en": "Mean clear-sky night skin temp 14.9 C -- above cold-wave threshold.",
       "message_ur": "سردی کی لہر کی علامت نہیں",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 28.7 C (0 day(s) offset)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 8 real MSG days; cross-checked against real WRF 2m temp 28.7 C (0 day(s) offset); 3 of 11 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47211,9 +47212,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 31.8 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 31.8 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 30.4 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 30.4 C (0 day(s) offset from this window)"
     },
     {
       "date": "20260622",
@@ -47227,9 +47228,9 @@
       "hazard": "cold_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean night skin temp 16.6 C -- above cold-wave threshold.",
+      "message_en": "Mean clear-sky night skin temp 18.9 C -- above cold-wave threshold.",
       "message_ur": "سردی کی لہر کی علامت نہیں",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 30.4 C (0 day(s) offset)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 10 real MSG days; cross-checked against real WRF 2m temp 30.4 C (0 day(s) offset); 1 of 11 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47243,9 +47244,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 14.9 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 21.5 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 22.7 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 10 real MSG days; cross-checked against real WRF 2m temp 22.7 C (0 day(s) offset from this window); 2 of 12 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47257,11 +47258,11 @@
       "lon": 74.31,
       "category": "fast",
       "hazard": "cold_wave",
-      "flag": true,
-      "confidence": 0.56,
-      "message_en": "Multi-day persistent low nighttime skin temperature (mean -2.1 C). Icing/frost de-icing advisory for aviation; general cold-stress warning for livestock/crops.",
-      "message_ur": "سردی کی لہر کا امکان (اوسط رات کا درجہ حرارت -2.1 C)",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 22.7 C (0 day(s) offset)"
+      "flag": false,
+      "confidence": 0.44,
+      "message_en": "Mean clear-sky night skin temp 13.0 C -- above cold-wave threshold.",
+      "message_ur": "سردی کی لہر کی علامت نہیں",
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 5 real MSG days; cross-checked against real WRF 2m temp 22.7 C (0 day(s) offset); 6 of 11 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47275,9 +47276,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp -10.1 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 5.3 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 23.8 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 2 real MSG days; cross-checked against real WRF 2m temp 23.8 C (0 day(s) offset from this window); 10 of 12 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47289,11 +47290,11 @@
       "lon": 75.63,
       "category": "fast",
       "hazard": "cold_wave",
-      "flag": true,
-      "confidence": 0.56,
-      "message_en": "Multi-day persistent low nighttime skin temperature (mean -10.6 C). Icing/frost de-icing advisory for aviation; general cold-stress warning for livestock/crops.",
-      "message_ur": "سردی کی لہر کا امکان (اوسط رات کا درجہ حرارت -10.6 C)",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 23.8 C (0 day(s) offset)"
+      "flag": false,
+      "confidence": 0.0,
+      "message_en": "Not enough clear-sky multi-day night skin-temperature data (10 of 11 available frames excluded as cloud-contaminated).",
+      "message_ur": "ناکافی صاف آسمان ڈیٹا",
+      "source": "IR10.8 night skin temp trend (insufficient clear-sky frames)"
     },
     {
       "date": "20260622",
@@ -47307,9 +47308,9 @@
       "hazard": "heat_wave",
       "flag": false,
       "confidence": 0.44,
-      "message_en": "Mean skin temp 8.1 C -- below heat-wave persistence threshold.",
+      "message_en": "Mean clear-sky skin temp 18.2 C -- below heat-wave persistence threshold.",
       "message_ur": "گرمی کی لہر کی علامت نہیں",
-      "source": "IR10.8 skin-temp persistence over 12 real MSG days; cross-checked against real WRF 2m temp 21.1 C (0 day(s) offset from this window)"
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 skin-temp persistence over 9 real MSG days; cross-checked against real WRF 2m temp 21.1 C (0 day(s) offset from this window); 3 of 12 frames excluded as cloud-contaminated"
     },
     {
       "date": "20260622",
@@ -47321,11 +47322,11 @@
       "lon": 73.47,
       "category": "fast",
       "hazard": "cold_wave",
-      "flag": true,
-      "confidence": 0.56,
-      "message_en": "Multi-day persistent low nighttime skin temperature (mean -10.0 C). Icing/frost de-icing advisory for aviation; general cold-stress warning for livestock/crops.",
-      "message_ur": "سردی کی لہر کا امکان (اوسط رات کا درجہ حرارت -10.0 C)",
-      "source": "IR10.8 night skin-temp persistence over 11 real MSG days; cross-checked against real WRF 2m temp 21.1 C (0 day(s) offset)"
+      "flag": false,
+      "confidence": 0.44,
+      "message_en": "Mean clear-sky night skin temp 14.0 C -- above cold-wave threshold.",
+      "message_ur": "سردی کی لہر کی علامت نہیں",
+      "source": "Clear-sky-gated (cloud_proxy < 0.3, same gate as frost) IR10.8 night skin-temp persistence over 6 real MSG days; cross-checked against real WRF 2m temp 21.1 C (0 day(s) offset); 5 of 11 frames excluded as cloud-contaminated"
     }
   ],
   "trends": [
