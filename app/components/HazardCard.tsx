@@ -14,12 +14,13 @@ const HAZARD_LABEL: Record<string, string> = {
   drought: "Drought",
   uv_index: "UV Index (proxy)",
   dust_storm: "Dust Storm",
+  residue_burning: "Crop-Residue Burning (regional proxy)",
 };
 
 const HAZARD_ICON: Record<string, string> = {
   thunderstorm: "⛈️", hail: "🧊", cloud_burst: "🌧️", heavy_rain: "🌊",
   fog: "🌫️", heat_wave: "🌡️", cold_wave: "❄️", frost: "🥶",
-  drought: "🏜️", uv_index: "☀️", dust_storm: "💨",
+  drought: "🏜️", uv_index: "☀️", dust_storm: "💨", residue_burning: "🔥",
 };
 
 // Confidence-meter color: red/amber/green only means something when the hazard is
